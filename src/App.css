@@ -1,0 +1,399 @@
+/* Navbar Container Style */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #1F2937;
+}
+
+/* Logo Style */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.text-green {
+  color: #55CC55;
+}
+
+/* Grouping the Buttons */
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+/* Button Style */
+button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-green {
+  background-color: #55CC55;
+  color: #000000;
+  transition: background-color 0.2s ease;
+}
+
+.btn-green:hover {
+  background-color: #44AA44;
+}
+
+.btn-dark {
+  background-color: transparent;
+  color: #FFFFFF;
+  transition: background-color 0.2s ease;
+}
+
+.btn-dark:hover {
+  background-color: #1F2937;
+}
+
+/* Header Container Style */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+/*Title Style */
+.header-title {
+  font-size: 4rem;
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+/* Subtitle Style */
+.header-subtitle {
+  color: #9CA3AF;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin-top: 5px;
+  line-height: 1.6;
+}
+
+/* Quote Container Style */
+.generator-layout {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 0 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Quote Box Style */
+.quote-card {
+  transition: max-width 0.4s ease, width 0.4s ease;
+  max-width: 900px;
+  width: 100%;
+  background-color: #12181F;
+  border-top: 4px solid #55CC55; /*make gradient*/
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  position: relative;
+}
+
+.quote-card.shrink {
+  max-width: 650px;
+}
+
+/* Quote Text Style */
+.quote-text {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 30px;
+  line-height: 1.4;
+  padding-right: 50px;
+}
+
+/* Bookmark Icon Style */
+.btn-favorite {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.btn-favorite:hover {
+  transform: scale(1.1);
+}
+
+/* Quote Info Line Style */
+.quote-info{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 0.9rem;
+}
+
+/* Specific Text Color*/
+.char-name{
+  color: #55CC55;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.char-name.clickable {
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  transition: text-decoration-color 0.2s ease;
+}
+
+.char-name.clickable:hover {
+  text-decoration-color: #55CC55;
+}
+
+
+.episode-name {
+  color: #9CA3AF;
+}
+
+.badge {
+  background-color: #1F2937;
+  color: #D1D5DB;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+}
+
+/* Footer Container Style */
+.generate-area{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+  gap: 15px;
+}
+
+.btn-generate {
+  background-color: #55CC55;
+  color: #000000;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 12px 30px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-generate:hover {
+  background-color: #45A045;
+}
+
+.char-btn-desc {
+  color: #6B7280;
+  font-size: 0.85rem;
+}
+
+
+/* FAVORITE PAGE STYLE */
+/* Favorites Container Style */
+.favorites-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  text-align: center;
+}
+
+/* Favorites Title Style */
+.favorites-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  margin-top: 0;
+}
+
+/*Empty State Style */
+.empty-state {
+  color: #9CA3AF;
+  font-size: 1.2rem;
+  margin-top: 60px;
+}
+
+/* Favorites List Style */
+.favorites-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  text-align: left;
+}
+
+/* Favorite Quote Card Style */
+.favorite-card {
+  background-color: #12181F;
+  border-top: 3px solid #55CC55;
+  border-radius: 8px;
+  padding: 25px;
+  display: flex ;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+  position: relative;
+}
+
+.favorite-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Favorite Quote Text Style */
+.favorite-quote {
+  color: #E5E7EB;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-style: italic;
+  text-align: center;
+  padding-right: 30px;
+}
+
+.favorite-quote-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-size: 0.9rem;
+}
+
+/* Favorite Quote Info Style */
+.favorite-card .character-name {
+  color: #55CC55;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.favorite-card .badge {
+  background-color: #1F2937;
+  color: #D1D5DB;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+}
+.favorite-card .episode-name {
+  color: #9CA3AF;
+}
+
+/* Remove Button Style */
+.btn-remove {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.btn-remove:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* Character Profile Panel Style */
+.profile-card {
+  background-color: #12181F;
+  border-top: 4px solid #55CC55;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  max-width: 0;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  padding: 0;
+  transition: all 0.4s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-card.open {
+  max-width: 350px;
+  max-height: 800px;
+  border-top: 4px solid #55CC55;
+  width: 100%;
+  opacity: 1;
+  padding: 40px 20px 20px;
+}
+
+.btn-close-profile {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #9CA3AF;
+}
+
+.btn-close-profile:hover {
+  color: #ff7272;
+}
+
+.profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #55CC55;
+  margin-bottom: 15px;
+}
+
+.profile-name {
+  color: #ffffff;
+  font-size: 1.5rem;
+  margin: 0 0 15px 0;
+  text-align: center;
+}
+
+.profile-details {
+  color: #D1D5DB;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  width: 100%;
+}
+
+.profile-details strong {
+  color: #ffffff;
+}
+
+.status {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.status.alive {
+  background-color: #55CC55;
+}
+
+.status.dead {
+  background-color: #EF4444;
+}
+
+.status.unknown {
+  background-color: #9CA3AF;
+}
